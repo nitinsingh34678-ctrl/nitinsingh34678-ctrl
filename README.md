@@ -1,21 +1,44 @@
-\<picture>
-&#x20; \<source media="(prefers-color-scheme: light)" srcset="[https://www.gitskins.com/api/section/pet-device?username=nitinsingh34678-ctrl&mode=light&v=2026-11-11](https://www.gitskins.com/api/section/pet-device?username=nitinsingh34678-ctrl\&mode=light\&v=2026-11-11)" />
-&#x20; \<img src="[https://www.gitskins.com/api/section/pet-device?username=nitinsingh34678-ctrl&mode=dark&v=2026-11-11](https://www.gitskins.com/api/section/pet-device?username=nitinsingh34678-ctrl\&mode=dark\&v=2026-11-11)" width="100%" alt="Nitin Singh's code pet" />
-\</picture>
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pet-device?username=nitinsingh34678-ctrl&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/pet-device?username=nitinsingh34678-ctrl&mode=dark&v=2026-11-11" width="100%" alt="Nitin Singh's code pet" />
+</picture>
 
-\<sub>My pet grows with my real contributions: a 13-week streak fills its meter, a full year of weeks makes it glow, and two quiet weeks put it to sleep until my next commit.\</sub>
+<sub>My pet grows with my real contributions: a 13-week streak fills its meter, a full year of weeks makes it glow, and two quiet weeks put it to sleep until my next commit.</sub>
 
-\<picture>
-&#x20; \<source media="(prefers-color-scheme: light)" srcset="[https://www.gitskins.com/api/section/pet-about?username=nitinsingh34678-ctrl&mode=light&v=2026-11-11](https://www.gitskins.com/api/section/pet-about?username=nitinsingh34678-ctrl\&mode=light\&v=2026-11-11)" />
-&#x20; \<img src="[https://www.gitskins.com/api/section/pet-about?username=nitinsingh34678-ctrl&mode=dark&v=2026-11-11](https://www.gitskins.com/api/section/pet-about?username=nitinsingh34678-ctrl\&mode=dark\&v=2026-11-11)" width="100%" alt="About Nitin Singh: Student | Learning Programming \&amp;amp; Computer Science · Exploring C, Python \&amp;amp; Core Programming Concept · Focused on logic, Problem-Solving \&amp;amp; hands-on projects" />
-\</picture>
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pet-about?username=nitinsingh34678-ctrl&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/pet-about?username=nitinsingh34678-ctrl&mode=dark&v=2026-11-11" width="100%" alt="About Nitin Singh" />
+</picture>
 
-\<a href="[https://github.com/nitinsingh34678-ctrl/Python_PBL](https://github.com/nitinsingh34678-ctrl/Python_PBL)">\<picture>\<source media="(prefers-color-scheme: light)" srcset="[https://www.gitskins.com/api/section/pet-card?username=nitinsingh34678-ctrl&i=0&r=Python_PBL&mode=light&v=2026-11-11](https://www.gitskins.com/api/section/pet-card?username=nitinsingh34678-ctrl\&i=0\&r=Python_PBL\&mode=light\&v=2026-11-11)" />\<img src="[https://www.gitskins.com/api/section/pet-card?username=nitinsingh34678-ctrl&i=0&r=Python_PBL&mode=dark&v=2026-11-11](https://www.gitskins.com/api/section/pet-card?username=nitinsingh34678-ctrl\&i=0\&r=Python_PBL\&mode=dark\&v=2026-11-11)" width="49%" alt="Python_PBL: Urban Water Demand Prediction" />\</picture>\</a> \<a href="[https://github.com/nitinsingh34678-ctrl/RESQ-disaster-response-simulator](https://github.com/nitinsingh34678-ctrl/RESQ-disaster-response-simulator)">\<picture>\<source media="(prefers-color-scheme: light)" srcset="[https://www.gitskins.com/api/section/pet-card?username=nitinsingh34678-ctrl&i=3&r=RESQ-disaster-response-simulator&mode=light&v=2026-11-11](https://www.gitskins.com/api/section/pet-card?username=nitinsingh34678-ctrl\&i=3\&r=RESQ-disaster-response-simulator\&mode=light\&v=2026-11-11)" />\<img src="[https://www.gitskins.com/api/section/pet-card?username=nitinsingh34678-ctrl&i=3&r=RESQ-disaster-response-simulator&mode=dark&v=2026-11-11](https://www.gitskins.com/api/section/pet-card?username=nitinsingh34678-ctrl\&i=3\&r=RESQ-disaster-response-simulator\&mode=dark\&v=2026-11-11)" width="49%" alt="RESQ-disaster-response-simulator: Offline C/C++ disaster rescue \&amp; emergency response simulator — severity-based triage (priority queue), resource allocation, and shortest-route dispatch (Dijkstra/BFS) with priority vs. FCFS comparison." />\</picture>\</a>
+<p align="center">
+  <a href="https://github.com/nitinsingh34678-ctrl/Python_PBL">
+    <picture>
+      <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pet-card?username=nitinsingh34678-ctrl&i=0&r=Python_PBL&mode=light&v=2026-11-11" />
+      <img src="https://www.gitskins.com/api/section/pet-card?username=nitinsingh34678-ctrl&i=0&r=Python_PBL&mode=dark&v=2026-11-11" width="49%" alt="Python_PBL" />
+    </picture>
+  </a>
+  <a href="https://github.com/nitinsingh34678-ctrl/RESQ-disaster-response-simulator">
+    <picture>
+      <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pet-card?username=nitinsingh34678-ctrl&i=3&r=RESQ-disaster-response-simulator&mode=light&v=2026-11-11" />
+      <img src="https://www.gitskins.com/api/section/pet-card?username=nitinsingh34678-ctrl&i=3&r=RESQ-disaster-response-simulator&mode=dark&v=2026-11-11" width="49%" alt="RESQ Disaster Response Simulator" />
+    </picture>
+  </a>
+</p>
 
-\<picture>   \<source media="(prefers-color-scheme: light)" srcset="[https://www.gitskins.com/api/section/pet-stack?username=nitinsingh34678-ctrl&mode=light&v=2026-11-11](https://www.gitskins.com/api/section/pet-stack?username=nitinsingh34678-ctrl\&mode=light\&v=2026-11-11)" />   \<img src="[https://www.gitskins.com/api/section/pet-stack?username=nitinsingh34678-ctrl&mode=dark&v=2026-11-11](https://www.gitskins.com/api/section/pet-stack?username=nitinsingh34678-ctrl\&mode=dark\&v=2026-11-11)" width="100%" alt="Languages: Jupyter Notebook, C++, C, CSS, JavaScript, HTML" /> \</picture>
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pet-stack?username=nitinsingh34678-ctrl&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/pet-stack?username=nitinsingh34678-ctrl&mode=dark&v=2026-11-11" width="100%" alt="Languages: Jupyter Notebook, C++, C, CSS, JavaScript, HTML" />
+</picture>
 
-\<picture>   \<source media="(prefers-color-scheme: light)" srcset="[https://www.gitskins.com/api/section/pet-log?username=nitinsingh34678-ctrl&mode=light&v=2026-11-11](https://www.gitskins.com/api/section/pet-log?username=nitinsingh34678-ctrl\&mode=light\&v=2026-11-11)" />   \<img src="[https://www.gitskins.com/api/section/pet-log?username=nitinsingh34678-ctrl&mode=dark&v=2026-11-11](https://www.gitskins.com/api/section/pet-log?username=nitinsingh34678-ctrl\&mode=dark\&v=2026-11-11)" width="100%" alt="The last 26 weeks of contributions, the streak and the year" /> \</picture>
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pet-log?username=nitinsingh34678-ctrl&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/pet-log?username=nitinsingh34678-ctrl&mode=dark&v=2026-11-11" width="100%" alt="The last 26 weeks of contributions, the streak and the year" />
+</picture>
 
-\<a href="[https://github.com/nitinsingh34678-ctrl](https://github.com/nitinsingh34678-ctrl)">GitHub\</a>
+<p align="center">
+  <a href="https://github.com/nitinsingh34678-ctrl">GitHub</a>
+</p>
 
-\<sub>Code Pet · fed by my real contributions · made with \<a href="[https://www.gitskins.com/readme-generator](https://www.gitskins.com/readme-generator)">GitSkins\</a>\</sub>
+<p align="center">
+  <sub>Code Pet · fed by my real contributions · made with <a href="https://www.gitskins.com/readme-generator">GitSkins</a></sub>
+</p>
